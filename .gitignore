@@ -1,0 +1,7 @@
+# Go build artifacts
+pokedexcli
+*.exe
+*.out
+
+# Go modules cache (usually not needed, but sometimes added)
+vendor/
